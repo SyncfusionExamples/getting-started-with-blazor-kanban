@@ -28,14 +28,19 @@ This sample shows the essential steps to integrate the [Blazor Kanban](https://w
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `GettingStarted.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd getting-started-with-blazor-kanban
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
